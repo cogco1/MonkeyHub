@@ -1,0 +1,1429 @@
+{
+  "schema": "MonkeyHubBenchmark@1",
+  "commit": "a3fd7780ec0fd09f9f110b40c1541b9a97075d6a",
+  "date": "2026-12-17T23:49:26Z",
+  "runner": {
+    "key": "windows",
+    "os": "windows",
+    "osVersion": "2025Server",
+    "platform": "Windows-2025Server-10.0.26100-SP0",
+    "python": "3.12.10",
+    "implementation": "CPython",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "cpuCount": 4,
+    "machine": "AMD64"
+  },
+  "settings": {
+    "samples": 5,
+    "firstLaunchSamples": 5,
+    "idleSeconds": 60.0,
+    "settleSeconds": 2.0,
+    "sizes": [
+      30,
+      150
+    ]
+  },
+  "projects": {
+    "30runs": {
+      "runs": 30,
+      "jsonFiles": 454
+    },
+    "150runs": {
+      "runs": 150,
+      "jsonFiles": 2916
+    }
+  },
+  "durationSeconds": 387.9,
+  "metrics": {
+    "hub_start.first_launch": {
+      "unit": "ms",
+      "samples": [
+        5079.7,
+        5109.2,
+        5134.3,
+        5141.7,
+        5293.8
+      ],
+      "median": 5134.3,
+      "p90": 5233.0
+    },
+    "hub_start.warm": {
+      "unit": "ms",
+      "samples": [
+        2314.1,
+        2115.1,
+        2121.8,
+        2191.3,
+        2124.6,
+        2124.1,
+        2149.6,
+        2061.5,
+        2082.0,
+        2125.1,
+        2064.7,
+        2119.2,
+        2055.4,
+        2082.7,
+        2115.7,
+        2057.5,
+        2047.1,
+        2059.7,
+        2116.6,
+        2059.0,
+        2057.6,
+        2055.7
+      ],
+      "median": 2098.9,
+      "p90": 2147.2
+    },
+    "project_open.30runs": {
+      "unit": "ms",
+      "samples": [
+        2640.0,
+        2591.6,
+        2593.1,
+        2660.1,
+        2651.4,
+        2664.1,
+        2705.7,
+        2580.3,
+        2678.3,
+        2621.2,
+        2661.3
+      ],
+      "median": 2651.4,
+      "p90": 2678.3
+    },
+    "route.design_history.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        29.2,
+        25.4,
+        24.2,
+        24.6,
+        28.3
+      ],
+      "median": 25.4,
+      "p90": 28.8
+    },
+    "route.design_history.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        20.6,
+        21.6,
+        21.4,
+        34.9,
+        23.5
+      ],
+      "median": 21.6,
+      "p90": 30.3
+    },
+    "route.worktrees.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        35.6,
+        44.4,
+        19.7,
+        21.6,
+        22.9
+      ],
+      "median": 22.9,
+      "p90": 40.9
+    },
+    "route.worktrees.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        19.6,
+        20.8,
+        20.0,
+        21.2,
+        22.9
+      ],
+      "median": 20.8,
+      "p90": 22.2
+    },
+    "route.artifacts.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        10.0,
+        11.1,
+        10.4,
+        10.3,
+        12.4
+      ],
+      "median": 10.4,
+      "p90": 11.9
+    },
+    "route.artifacts.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        8.5,
+        9.3,
+        9.7,
+        10.0,
+        11.9
+      ],
+      "median": 9.7,
+      "p90": 11.1
+    },
+    "route.documents.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        5.8,
+        6.2,
+        19.7,
+        6.6,
+        7.5
+      ],
+      "median": 6.6,
+      "p90": 14.8
+    },
+    "route.documents.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        5.4,
+        5.7,
+        6.6,
+        30.6,
+        22.8
+      ],
+      "median": 6.6,
+      "p90": 27.5
+    },
+    "route.working_source.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        20.1,
+        10.7,
+        11.7,
+        25.0,
+        35.7
+      ],
+      "median": 20.1,
+      "p90": 31.4
+    },
+    "route.working_source.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        9.6,
+        10.0,
+        27.5,
+        10.5,
+        13.4
+      ],
+      "median": 10.5,
+      "p90": 21.9
+    },
+    "route.board.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        5.8,
+        6.6,
+        19.0,
+        7.6,
+        8.3
+      ],
+      "median": 7.6,
+      "p90": 14.7
+    },
+    "route.board.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        3.5,
+        3.8,
+        4.4,
+        3.9,
+        14.7
+      ],
+      "median": 3.9,
+      "p90": 10.5
+    },
+    "open_modeling.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        205.1,
+        199.5,
+        180.2,
+        198.1,
+        206.2
+      ],
+      "median": 199.5,
+      "p90": 205.8
+    },
+    "open_modeling.model.cold.30runs": {
+      "unit": "ms",
+      "samples": [
+        166.1,
+        158.1,
+        147.4,
+        162.4,
+        147.0
+      ],
+      "median": 158.1,
+      "p90": 164.6
+    },
+    "open_modeling.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        200.7,
+        196.1,
+        185.4,
+        202.4,
+        183.8
+      ],
+      "median": 196.1,
+      "p90": 201.7
+    },
+    "open_modeling.model.warm.30runs": {
+      "unit": "ms",
+      "samples": [
+        154.1,
+        149.9,
+        153.7,
+        160.0,
+        141.4
+      ],
+      "median": 153.7,
+      "p90": 157.6
+    },
+    "idle.hub.cpu.30runs": {
+      "unit": "s",
+      "samples": [
+        0.109
+      ],
+      "median": 0.109,
+      "p90": 0.109
+    },
+    "idle.hub.read.30runs": {
+      "unit": "bytes",
+      "samples": [
+        0
+      ],
+      "median": 0,
+      "p90": 0
+    },
+    "idle.worker.cpu.30runs": {
+      "unit": "s",
+      "samples": [
+        1.234
+      ],
+      "median": 1.234,
+      "p90": 1.234
+    },
+    "idle.worker.read.30runs": {
+      "unit": "bytes",
+      "samples": [
+        8562133
+      ],
+      "median": 8562133,
+      "p90": 8562133
+    },
+    "project_open.150runs": {
+      "unit": "ms",
+      "samples": [
+        2773.9,
+        2830.6,
+        2787.9,
+        2815.7,
+        2789.8,
+        2716.7,
+        2834.5,
+        2803.4,
+        2869.4,
+        2789.5,
+        2776.4
+      ],
+      "median": 2789.8,
+      "p90": 2834.5
+    },
+    "route.design_history.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        38.2,
+        36.3,
+        37.3,
+        36.5,
+        38.7
+      ],
+      "median": 37.3,
+      "p90": 38.5
+    },
+    "route.design_history.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        63.0,
+        61.8,
+        32.9,
+        32.8,
+        32.8
+      ],
+      "median": 32.9,
+      "p90": 62.5
+    },
+    "route.worktrees.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        45.4,
+        43.6,
+        43.0,
+        43.2,
+        43.8
+      ],
+      "median": 43.6,
+      "p90": 44.7
+    },
+    "route.worktrees.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        43.4,
+        56.2,
+        41.9,
+        43.0,
+        43.1
+      ],
+      "median": 43.1,
+      "p90": 51.1
+    },
+    "route.artifacts.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        29.5,
+        27.1,
+        26.3,
+        45.4,
+        27.2
+      ],
+      "median": 27.2,
+      "p90": 39.0
+    },
+    "route.artifacts.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        27.2,
+        27.0,
+        40.6,
+        28.8,
+        27.0
+      ],
+      "median": 27.2,
+      "p90": 35.8
+    },
+    "route.documents.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        7.4,
+        6.4,
+        6.9,
+        7.4,
+        6.9
+      ],
+      "median": 6.9,
+      "p90": 7.4
+    },
+    "route.documents.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        6.7,
+        7.0,
+        6.0,
+        7.5,
+        7.0
+      ],
+      "median": 7.0,
+      "p90": 7.3
+    },
+    "route.working_source.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        26.4,
+        12.7,
+        12.7,
+        23.9,
+        27.5
+      ],
+      "median": 23.9,
+      "p90": 27.1
+    },
+    "route.working_source.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        25.0,
+        29.3,
+        12.0,
+        13.5,
+        25.0
+      ],
+      "median": 25.0,
+      "p90": 27.6
+    },
+    "route.board.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        6.9,
+        16.4,
+        6.5,
+        6.1,
+        6.6
+      ],
+      "median": 6.6,
+      "p90": 12.6
+    },
+    "route.board.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        3.6,
+        3.6,
+        3.4,
+        4.0,
+        3.6
+      ],
+      "median": 3.6,
+      "p90": 3.9
+    },
+    "open_modeling.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        649.8,
+        618.0,
+        591.2,
+        628.9,
+        632.2
+      ],
+      "median": 628.9,
+      "p90": 642.7
+    },
+    "open_modeling.model.cold.150runs": {
+      "unit": "ms",
+      "samples": [
+        627.5,
+        597.6,
+        569.5,
+        608.1,
+        610.8
+      ],
+      "median": 608.1,
+      "p90": 620.8
+    },
+    "open_modeling.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        420.2,
+        454.2,
+        419.8,
+        397.8,
+        398.6
+      ],
+      "median": 419.8,
+      "p90": 440.6
+    },
+    "open_modeling.model.warm.150runs": {
+      "unit": "ms",
+      "samples": [
+        398.3,
+        436.6,
+        398.5,
+        370.7,
+        377.5
+      ],
+      "median": 398.3,
+      "p90": 421.4
+    },
+    "idle.hub.cpu.150runs": {
+      "unit": "s",
+      "samples": [
+        0.266
+      ],
+      "median": 0.266,
+      "p90": 0.266
+    },
+    "idle.hub.read.150runs": {
+      "unit": "bytes",
+      "samples": [
+        0
+      ],
+      "median": 0,
+      "p90": 0
+    },
+    "idle.worker.cpu.150runs": {
+      "unit": "s",
+      "samples": [
+        0.328
+      ],
+      "median": 0.328,
+      "p90": 0.328
+    },
+    "idle.worker.read.150runs": {
+      "unit": "bytes",
+      "samples": [
+        0
+      ],
+      "median": 0,
+      "p90": 0
+    }
+  },
+  "details": {
+    "projectOpen": {
+      "30runs": [
+        {
+          "totalMs": 2640.0,
+          "readyMs": 2621.3,
+          "bindingMs": 18.7
+        },
+        {
+          "totalMs": 2591.6,
+          "readyMs": 2568.7,
+          "bindingMs": 22.9
+        },
+        {
+          "totalMs": 2593.1,
+          "readyMs": 2570.4,
+          "bindingMs": 22.6
+        },
+        {
+          "totalMs": 2660.1,
+          "readyMs": 2641.7,
+          "bindingMs": 18.4
+        },
+        {
+          "totalMs": 2651.4,
+          "readyMs": 2625.6,
+          "bindingMs": 25.8
+        },
+        {
+          "totalMs": 2664.1,
+          "readyMs": 2641.9,
+          "bindingMs": 22.2
+        },
+        {
+          "totalMs": 2705.7,
+          "readyMs": 2685.2,
+          "bindingMs": 20.5
+        },
+        {
+          "totalMs": 2580.3,
+          "readyMs": 2562.3,
+          "bindingMs": 18.0
+        },
+        {
+          "totalMs": 2678.3,
+          "readyMs": 2653.3,
+          "bindingMs": 25.0
+        },
+        {
+          "totalMs": 2621.2,
+          "readyMs": 2606.0,
+          "bindingMs": 15.3
+        },
+        {
+          "totalMs": 2661.3,
+          "readyMs": 2639.4,
+          "bindingMs": 21.9
+        }
+      ],
+      "150runs": [
+        {
+          "totalMs": 2773.9,
+          "readyMs": 2756.2,
+          "bindingMs": 17.7
+        },
+        {
+          "totalMs": 2830.6,
+          "readyMs": 2814.1,
+          "bindingMs": 16.5
+        },
+        {
+          "totalMs": 2787.9,
+          "readyMs": 2770.2,
+          "bindingMs": 17.7
+        },
+        {
+          "totalMs": 2815.7,
+          "readyMs": 2800.2,
+          "bindingMs": 15.5
+        },
+        {
+          "totalMs": 2789.8,
+          "readyMs": 2773.4,
+          "bindingMs": 16.3
+        },
+        {
+          "totalMs": 2716.7,
+          "readyMs": 2700.1,
+          "bindingMs": 16.6
+        },
+        {
+          "totalMs": 2834.5,
+          "readyMs": 2816.8,
+          "bindingMs": 17.7
+        },
+        {
+          "totalMs": 2803.4,
+          "readyMs": 2787.5,
+          "bindingMs": 15.8
+        },
+        {
+          "totalMs": 2869.4,
+          "readyMs": 2855.2,
+          "bindingMs": 14.1
+        },
+        {
+          "totalMs": 2789.5,
+          "readyMs": 2751.2,
+          "bindingMs": 38.2
+        },
+        {
+          "totalMs": 2776.4,
+          "readyMs": 2759.4,
+          "bindingMs": 17.0
+        }
+      ]
+    },
+    "openModeling": {
+      "cold, 30 runs": {
+        "totalMs": 205.12070000017957,
+        "modelMs": 166.11140000009073,
+        "rounds": 4,
+        "model": {
+          "files": [
+            "290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55"
+          ],
+          "runId": "studio-cand-005",
+          "bytes": 11308,
+          "prefetched": true
+        },
+        "requests": [
+          {
+            "chain": "store",
+            "path": "/api/index",
+            "status": 200,
+            "startMs": 0.5,
+            "ms": 28.2,
+            "bytes": 134555
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/protocol",
+            "status": 200,
+            "startMs": 0.8,
+            "ms": 15.7,
+            "bytes": 570
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 1.2,
+            "ms": 19.3,
+            "bytes": 411
+          },
+          {
+            "chain": "tree",
+            "path": "/api/working-source?workspace=modeling",
+            "status": 200,
+            "startMs": 21.3,
+            "ms": 44.5,
+            "bytes": 1222
+          },
+          {
+            "chain": "tree",
+            "path": "/api/worktrees",
+            "status": 200,
+            "startMs": 21.4,
+            "ms": 74.1,
+            "bytes": 12069
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-draft",
+            "status": 200,
+            "startMs": 21.7,
+            "ms": 24.1,
+            "bytes": 5947
+          },
+          {
+            "chain": "session",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 22.4,
+            "ms": 25.8,
+            "bytes": 411
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts",
+            "status": 200,
+            "startMs": 22.8,
+            "ms": 44.6,
+            "bytes": 78261
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 68.1,
+            "ms": 73.3,
+            "bytes": 24500
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-copies",
+            "status": 200,
+            "startMs": 68.2,
+            "ms": 31.3,
+            "bytes": 20
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 95.8,
+            "ms": 49.6,
+            "bytes": 24500
+          },
+          {
+            "chain": "session",
+            "path": "/api/state?run=studio-cand-019&sourceStageRef=project%3A%2F%2Fsynthetic-bench-30%2Fruns%2Fstudio-cand-005%2Freviews%2Fdesign-stage-4be555c59ce8a0f764f87020dda7c2a82ebb2b1a5424e97f991bcc370c48699d.json",
+            "status": 200,
+            "startMs": 142.1,
+            "ms": 29.5,
+            "bytes": 5336
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts/290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55/bytes",
+            "status": 200,
+            "startMs": 142.2,
+            "ms": 23.9,
+            "bytes": 11308
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 145.7,
+            "ms": 53.4,
+            "bytes": 23023
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 172.0,
+            "ms": 33.2,
+            "bytes": 23023
+          }
+        ]
+      },
+      "warm, 30 runs": {
+        "totalMs": 200.7455000000391,
+        "modelMs": 154.14299999997638,
+        "rounds": 4,
+        "model": {
+          "files": [
+            "290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55"
+          ],
+          "runId": "studio-cand-005",
+          "bytes": 11308,
+          "prefetched": true
+        },
+        "requests": [
+          {
+            "chain": "store",
+            "path": "/api/index",
+            "status": 200,
+            "startMs": 0.3,
+            "ms": 12.2,
+            "bytes": 134555
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/protocol",
+            "status": 200,
+            "startMs": 0.5,
+            "ms": 7.6,
+            "bytes": 570
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 0.9,
+            "ms": 31.7,
+            "bytes": 411
+          },
+          {
+            "chain": "tree",
+            "path": "/api/working-source?workspace=modeling",
+            "status": 200,
+            "startMs": 33.2,
+            "ms": 34.2,
+            "bytes": 1222
+          },
+          {
+            "chain": "tree",
+            "path": "/api/worktrees",
+            "status": 200,
+            "startMs": 33.4,
+            "ms": 60.4,
+            "bytes": 12069
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-draft",
+            "status": 200,
+            "startMs": 33.5,
+            "ms": 17.7,
+            "bytes": 5947
+          },
+          {
+            "chain": "session",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 33.7,
+            "ms": 18.8,
+            "bytes": 411
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts",
+            "status": 200,
+            "startMs": 33.9,
+            "ms": 40.9,
+            "bytes": 78261
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 75.6,
+            "ms": 61.4,
+            "bytes": 24500
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-copies",
+            "status": 200,
+            "startMs": 75.6,
+            "ms": 33.1,
+            "bytes": 20
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 94.0,
+            "ms": 56.0,
+            "bytes": 24500
+          },
+          {
+            "chain": "session",
+            "path": "/api/state?run=studio-cand-019&sourceStageRef=project%3A%2F%2Fsynthetic-bench-30%2Fruns%2Fstudio-cand-005%2Freviews%2Fdesign-stage-4be555c59ce8a0f764f87020dda7c2a82ebb2b1a5424e97f991bcc370c48699d.json",
+            "status": 200,
+            "startMs": 137.5,
+            "ms": 30.8,
+            "bytes": 5336
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts/290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55/bytes",
+            "status": 200,
+            "startMs": 137.7,
+            "ms": 16.5,
+            "bytes": 11308
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 150.5,
+            "ms": 41.8,
+            "bytes": 23023
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 168.8,
+            "ms": 32.0,
+            "bytes": 23023
+          }
+        ]
+      },
+      "cold, 150 runs": {
+        "totalMs": 649.7716999999739,
+        "modelMs": 627.5023000000601,
+        "rounds": 4,
+        "model": {
+          "files": [
+            "290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55"
+          ],
+          "runId": "studio-cand-037",
+          "bytes": 11308,
+          "prefetched": true
+        },
+        "requests": [
+          {
+            "chain": "store",
+            "path": "/api/index",
+            "status": 200,
+            "startMs": 0.5,
+            "ms": 270.4,
+            "bytes": 779485
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/protocol",
+            "status": 200,
+            "startMs": 0.9,
+            "ms": 10.6,
+            "bytes": 570
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 1.3,
+            "ms": 12.4,
+            "bytes": 414
+          },
+          {
+            "chain": "tree",
+            "path": "/api/working-source?workspace=modeling",
+            "status": 200,
+            "startMs": 14.2,
+            "ms": 79.3,
+            "bytes": 2222
+          },
+          {
+            "chain": "tree",
+            "path": "/api/worktrees",
+            "status": 200,
+            "startMs": 14.3,
+            "ms": 143.5,
+            "bytes": 45857
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-draft",
+            "status": 200,
+            "startMs": 14.5,
+            "ms": 28.1,
+            "bytes": 39073
+          },
+          {
+            "chain": "session",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 15.5,
+            "ms": 30.0,
+            "bytes": 414
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts",
+            "status": 200,
+            "startMs": 15.9,
+            "ms": 181.9,
+            "bytes": 524393
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 158.1,
+            "ms": 103.9,
+            "bytes": 126072
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 201.9,
+            "ms": 155.3,
+            "bytes": 126072
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-copies",
+            "status": 200,
+            "startMs": 202.0,
+            "ms": 408.5,
+            "bytes": 20
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 263.0,
+            "ms": 116.9,
+            "bytes": 124591
+          },
+          {
+            "chain": "session",
+            "path": "/api/state?run=studio-cand-139&sourceStageRef=project%3A%2F%2Fsynthetic-bench-150%2Fruns%2Fstudio-cand-037%2Freviews%2Fdesign-stage-0c2dca8ce6abcf227e72f29e66dd8507022a76f78be319b187ee78030a2de018.json",
+            "status": 200,
+            "startMs": 611.6,
+            "ms": 33.5,
+            "bytes": 5341
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts/290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55/bytes",
+            "status": 200,
+            "startMs": 611.7,
+            "ms": 15.8,
+            "bytes": 11308
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 304,
+            "startMs": 645.4,
+            "ms": 4.4,
+            "bytes": 124591
+          }
+        ]
+      },
+      "warm, 150 runs": {
+        "totalMs": 420.2041000000918,
+        "modelMs": 398.3351000001676,
+        "rounds": 4,
+        "model": {
+          "files": [
+            "290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55"
+          ],
+          "runId": "studio-cand-037",
+          "bytes": 11308,
+          "prefetched": true
+        },
+        "requests": [
+          {
+            "chain": "store",
+            "path": "/api/index",
+            "status": 200,
+            "startMs": 0.3,
+            "ms": 219.3,
+            "bytes": 779485
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/protocol",
+            "status": 200,
+            "startMs": 0.6,
+            "ms": 13.5,
+            "bytes": 570
+          },
+          {
+            "chain": "workspace",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 0.9,
+            "ms": 14.9,
+            "bytes": 414
+          },
+          {
+            "chain": "tree",
+            "path": "/api/working-source?workspace=modeling",
+            "status": 200,
+            "startMs": 16.5,
+            "ms": 76.7,
+            "bytes": 2222
+          },
+          {
+            "chain": "tree",
+            "path": "/api/worktrees",
+            "status": 200,
+            "startMs": 16.6,
+            "ms": 139.3,
+            "bytes": 45857
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-draft",
+            "status": 200,
+            "startMs": 16.8,
+            "ms": 27.4,
+            "bytes": 39073
+          },
+          {
+            "chain": "session",
+            "path": "/api/project",
+            "status": 200,
+            "startMs": 17.5,
+            "ms": 26.1,
+            "bytes": 414
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts",
+            "status": 200,
+            "startMs": 18.2,
+            "ms": 175.6,
+            "bytes": 524393
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 156.2,
+            "ms": 159.3,
+            "bytes": 126072
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=main",
+            "status": 200,
+            "startMs": 197.5,
+            "ms": 170.0,
+            "bytes": 126072
+          },
+          {
+            "chain": "session",
+            "path": "/api/working-copies",
+            "status": 200,
+            "startMs": 197.6,
+            "ms": 136.4,
+            "bytes": 20
+          },
+          {
+            "chain": "tree",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 200,
+            "startMs": 317.2,
+            "ms": 74.3,
+            "bytes": 124591
+          },
+          {
+            "chain": "session",
+            "path": "/api/state?run=studio-cand-139&sourceStageRef=project%3A%2F%2Fsynthetic-bench-150%2Fruns%2Fstudio-cand-037%2Freviews%2Fdesign-stage-0c2dca8ce6abcf227e72f29e66dd8507022a76f78be319b187ee78030a2de018.json",
+            "status": 200,
+            "startMs": 368.5,
+            "ms": 46.9,
+            "bytes": 5341
+          },
+          {
+            "chain": "session",
+            "path": "/api/artifacts/290e3b80eb7fa79c1c71c1db154df6b6c08ab68cb13521dea8e0d9bf217a6c55/bytes",
+            "status": 200,
+            "startMs": 368.6,
+            "ms": 29.7,
+            "bytes": 11308
+          },
+          {
+            "chain": "session",
+            "path": "/api/design-history?branchId=alternative",
+            "status": 304,
+            "startMs": 415.8,
+            "ms": 4.4,
+            "bytes": 124591
+          }
+        ]
+      }
+    },
+    "idle": {
+      "30runs": {
+        "seconds": 60.0,
+        "quietAfterSeconds": 2.0,
+        "pids": {
+          "hub": [
+            6236
+          ],
+          "worker": [
+            3600,
+            1604,
+            7020,
+            7976,
+            1816,
+            5304
+          ]
+        },
+        "hub": {
+          "cpuSeconds": 0.109375,
+          "readBytes": 0
+        },
+        "worker": {
+          "cpuSeconds": 1.234375,
+          "readBytes": 8562133
+        },
+        "windows": [
+          {
+            "hub": {
+              "cpuSeconds": 0.016,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.797,
+              "readBytes": 8562133
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.078,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.0,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.094,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.016,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.094,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.016,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.078,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.016,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.094,
+              "readBytes": 0
+            }
+          }
+        ]
+      },
+      "150runs": {
+        "seconds": 60.0,
+        "quietAfterSeconds": 6.0,
+        "pids": {
+          "hub": [
+            7148
+          ],
+          "worker": [
+            8520,
+            8964,
+            7004,
+            8084,
+            7800,
+            7048
+          ]
+        },
+        "hub": {
+          "cpuSeconds": 0.265625,
+          "readBytes": 0
+        },
+        "worker": {
+          "cpuSeconds": 0.328125,
+          "readBytes": 0
+        },
+        "windows": [
+          {
+            "hub": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.062,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.031,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.078,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.047,
+              "readBytes": 0
+            }
+          },
+          {
+            "hub": {
+              "cpuSeconds": 0.016,
+              "readBytes": 0
+            },
+            "worker": {
+              "cpuSeconds": 0.078,
+              "readBytes": 0
+            }
+          }
+        ]
+      }
+    },
+    "projection": {
+      "30runs": [
+        637.3,
+        636.6,
+        637.4,
+        636.8,
+        642.2,
+        654.1,
+        653.8,
+        651.6,
+        640.2,
+        659.6,
+        637.9
+      ],
+      "150runs": [
+        1845.8,
+        1726.1,
+        1746.7,
+        1724.4,
+        1735.4,
+        1726.2,
+        1708.2,
+        1709.0,
+        1742.6,
+        1709.1,
+        1706.4
+      ]
+    }
+  },
+  "failures": []
+}
