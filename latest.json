@@ -478,8 +478,8 @@
       }
     },
     "windows-local": {
-      "file": "results/windows-local/2026-12-31-f250f2458b33.json",
-      "date": "2026-12-31T01:08:39Z",
+      "file": "results/windows-local/2027-01-01-f250f2458b33.json",
+      "date": "2027-01-01T04:01:00Z",
       "commit": "f250f2458b337affe5edfed7c723dd56a3150cce",
       "runner": {
         "key": "windows-local",
@@ -495,98 +495,98 @@
       "metrics": {
         "hub_start.warm": {
           "unit": "ms",
-          "median": 6050.3,
-          "p90": 6233.3
+          "median": 5429.4,
+          "p90": 5766.5
         },
         "project_open.30runs": {
           "unit": "ms",
-          "median": 7689.7,
-          "p90": 7875.8
+          "median": 7191.3,
+          "p90": 7792.0
         },
         "route.design_history.cold.30runs": {
           "unit": "ms",
-          "median": 141.1,
-          "p90": 144.5
+          "median": 125.2,
+          "p90": 146.1
         },
         "route.design_history.warm.30runs": {
           "unit": "ms",
-          "median": 137.9,
-          "p90": 148.8
+          "median": 128.2,
+          "p90": 148.1
         },
         "route.worktrees.cold.30runs": {
           "unit": "ms",
-          "median": 113.7,
-          "p90": 117.7
+          "median": 117.8,
+          "p90": 119.4
         },
         "route.worktrees.warm.30runs": {
           "unit": "ms",
-          "median": 114.9,
-          "p90": 117.8
+          "median": 103.0,
+          "p90": 118.9
         },
         "route.artifacts.cold.30runs": {
           "unit": "ms",
-          "median": 30.8,
-          "p90": 40.1
+          "median": 29.0,
+          "p90": 29.7
         },
         "route.artifacts.warm.30runs": {
           "unit": "ms",
-          "median": 14.4,
-          "p90": 33.3
+          "median": 28.5,
+          "p90": 34.6
         },
         "route.documents.cold.30runs": {
           "unit": "ms",
-          "median": 24.1,
-          "p90": 29.2
+          "median": 27.3,
+          "p90": 30.2
         },
         "route.documents.warm.30runs": {
           "unit": "ms",
-          "median": 12.6,
-          "p90": 17.7
+          "median": 20.7,
+          "p90": 24.0
         },
         "route.working_source.cold.30runs": {
           "unit": "ms",
-          "median": 44.9,
-          "p90": 54.9
+          "median": 61.9,
+          "p90": 63.0
         },
         "route.working_source.warm.30runs": {
           "unit": "ms",
-          "median": 38.4,
-          "p90": 50.8
+          "median": 65.8,
+          "p90": 70.2
         },
         "route.board.cold.30runs": {
           "unit": "ms",
-          "median": 26.3,
-          "p90": 34.1
+          "median": 24.8,
+          "p90": 32.9
         },
         "route.board.warm.30runs": {
           "unit": "ms",
-          "median": 22.5,
-          "p90": 30.7
+          "median": 22.0,
+          "p90": 22.2
         },
         "open_modeling.cold.30runs": {
           "unit": "ms",
-          "median": 542.4,
-          "p90": 542.4
+          "median": 524.1,
+          "p90": 529.9
         },
         "open_modeling.model.cold.30runs": {
           "unit": "ms",
-          "median": 333.0,
-          "p90": 347.2
+          "median": 291.0,
+          "p90": 301.0
         },
         "open_modeling.warm.30runs": {
           "unit": "ms",
-          "median": 526.1,
-          "p90": 529.9
+          "median": 539.5,
+          "p90": 549.2
         },
         "open_modeling.model.warm.30runs": {
           "unit": "ms",
-          "median": 329.6,
-          "p90": 343.5
+          "median": 297.1,
+          "p90": 334.8
         },
         "idle.hub.cpu.30runs": {
           "unit": "s",
-          "median": 0.297,
-          "p90": 0.297
+          "median": 0.172,
+          "p90": 0.172
         },
         "idle.hub.read.30runs": {
           "unit": "bytes",
@@ -595,8 +595,8 @@
         },
         "idle.worker.cpu.30runs": {
           "unit": "s",
-          "median": 0.984,
-          "p90": 0.984
+          "median": 0.672,
+          "p90": 0.672
         },
         "idle.worker.read.30runs": {
           "unit": "bytes",
@@ -605,93 +605,93 @@
         },
         "project_open.150runs": {
           "unit": "ms",
-          "median": 8830.4,
-          "p90": 8862.6
+          "median": 8109.4,
+          "p90": 8409.3
         },
         "route.design_history.cold.150runs": {
           "unit": "ms",
-          "median": 245.0,
-          "p90": 259.6
+          "median": 270.6,
+          "p90": 279.9
         },
         "route.design_history.warm.150runs": {
           "unit": "ms",
-          "median": 207.1,
-          "p90": 208.8
+          "median": 232.4,
+          "p90": 236.1
         },
         "route.worktrees.cold.150runs": {
           "unit": "ms",
-          "median": 251.9,
-          "p90": 267.9
+          "median": 259.9,
+          "p90": 270.9
         },
         "route.worktrees.warm.150runs": {
           "unit": "ms",
-          "median": 277.9,
-          "p90": 279.9
+          "median": 267.5,
+          "p90": 268.2
         },
         "route.artifacts.cold.150runs": {
           "unit": "ms",
-          "median": 108.5,
-          "p90": 116.4
+          "median": 97.6,
+          "p90": 104.7
         },
         "route.artifacts.warm.150runs": {
           "unit": "ms",
-          "median": 91.1,
-          "p90": 97.6
+          "median": 74.3,
+          "p90": 76.5
         },
         "route.documents.cold.150runs": {
           "unit": "ms",
-          "median": 12.0,
-          "p90": 21.2
+          "median": 27.9,
+          "p90": 29.6
         },
         "route.documents.warm.150runs": {
           "unit": "ms",
-          "median": 17.5,
-          "p90": 22.1
+          "median": 26.9,
+          "p90": 29.1
         },
         "route.working_source.cold.150runs": {
           "unit": "ms",
-          "median": 60.3,
-          "p90": 65.4
+          "median": 69.9,
+          "p90": 74.9
         },
         "route.working_source.warm.150runs": {
           "unit": "ms",
-          "median": 78.3,
-          "p90": 79.8
+          "median": 50.5,
+          "p90": 75.5
         },
         "route.board.cold.150runs": {
           "unit": "ms",
-          "median": 31.8,
-          "p90": 44.8
+          "median": 33.3,
+          "p90": 36.4
         },
         "route.board.warm.150runs": {
           "unit": "ms",
-          "median": 25.1,
-          "p90": 26.8
+          "median": 22.1,
+          "p90": 23.1
         },
         "open_modeling.cold.150runs": {
           "unit": "ms",
-          "median": 2467.6,
-          "p90": 2488.9
+          "median": 2547.7,
+          "p90": 2747.2
         },
         "open_modeling.model.cold.150runs": {
           "unit": "ms",
-          "median": 2231.9,
-          "p90": 2265.8
+          "median": 2282.3,
+          "p90": 2493.6
         },
         "open_modeling.warm.150runs": {
           "unit": "ms",
-          "median": 1000.4,
-          "p90": 1004.5
+          "median": 950.3,
+          "p90": 1055.0
         },
         "open_modeling.model.warm.150runs": {
           "unit": "ms",
-          "median": 672.0,
-          "p90": 709.0
+          "median": 620.1,
+          "p90": 683.2
         },
         "idle.hub.cpu.150runs": {
           "unit": "s",
-          "median": 0.344,
-          "p90": 0.344
+          "median": 0.25,
+          "p90": 0.25
         },
         "idle.hub.read.150runs": {
           "unit": "bytes",
@@ -700,8 +700,8 @@
         },
         "idle.worker.cpu.150runs": {
           "unit": "s",
-          "median": 1.344,
-          "p90": 1.344
+          "median": 1.156,
+          "p90": 1.156
         },
         "idle.worker.read.150runs": {
           "unit": "bytes",
